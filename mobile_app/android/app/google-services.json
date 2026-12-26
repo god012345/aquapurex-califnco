@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "912456942679",
+    "project_id": "aquapurex-califnco",
+    "storage_bucket": "aquapurex-califnco.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:912456942679:android:68a78dd7847a4655608f12",
+        "android_client_info": {
+          "package_name": "com.example.aquapurex_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJiKp0Pkx7YyPINhQ20-pIhM_BWyOMySY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
