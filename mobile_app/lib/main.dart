@@ -9,7 +9,19 @@ import 'screens/home_shell.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  await Firebase.initializeApp();
+  try {
+    await Firebase.initializeApp(
+      options: const FirebaseOptions(
+        apiKey: 'AIzaSyBJiKp0Pkx7YyPINhQ20-pIhM_BWyOMySY',
+        appId: '1:912456942679:android:68a78dd7847a4655608f12',
+        messagingSenderId: '912456942679',
+        projectId: 'aquapurex-califnco',
+        storageBucket: 'aquapurex-califnco.firebasestorage.app',
+      ),
+    );
+  } catch (e) {
+    debugPrint('Firebase init error: $e');
+  }
   try {
     await FirebaseMessaging.instance.requestPermission();
   } catch (_) {}
